@@ -21,7 +21,7 @@
     "@coze-arch/vitest-config": "workspace:*",
     "@types/react-virtualized-auto-sizer": "^1.0.4",
     "@types/react-window": "^1.8.8",
-    "vitest": "~3.0.5"
+    "vitest": "~4.1.8"
   }
 }
 
