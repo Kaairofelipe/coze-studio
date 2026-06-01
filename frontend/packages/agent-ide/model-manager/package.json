@@ -78,7 +78,7 @@
     "use-event-callback": "~0.1.0",
     "vite": "^4.3.9",
     "vite-plugin-svgr": "~3.3.0",
-    "vitest": "~3.0.5",
+    "vitest": "~4.1.8",
     "webpack": "~5.91.0",
     "zustand": "^4.4.7"
   },
