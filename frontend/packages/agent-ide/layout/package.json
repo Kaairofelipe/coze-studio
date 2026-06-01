@@ -53,7 +53,7 @@
     "copy-to-clipboard": "^3.3.3",
     "immer": "^10.0.3",
     "lodash-es": "^4.17.21",
-    "nanoid": "^4.0.2",
+    "nanoid": "^5.1.11",
     "react-helmet": "^6.1.0",
     "zustand": "^4.4.7"
   },
@@ -80,10 +80,10 @@
     "styled-components": ">= 2",
     "stylelint": "^15.11.0",
     "typescript": "~5.8.2",
-    "vite": "^4.3.9",
+    "vite": "^8.0.16",
     "vite-plugin-svgr": "~3.3.0",
-    "vitest": "~3.0.5",
-    "webpack": "~5.91.0"
+    "vitest": "~4.1.8",
+    "webpack": "~5.107.2"
   },
   "peerDependencies": {
     "react": ">=18.2.0",
