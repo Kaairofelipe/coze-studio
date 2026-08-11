@@ -64,7 +64,7 @@
     "eventemitter3": "^5.0.1",
     "immer": "^10.0.3",
     "lodash-es": "^4.17.21",
-    "nanoid": "^4.0.2",
+    "nanoid": "^6.0.1",
     "reflect-metadata": "^0.1.13",
     "semver": "^7.3.7",
     "slate": "0.101.5",

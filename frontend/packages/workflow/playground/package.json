@@ -138,7 +138,7 @@
     "lodash-es": "^4.17.21",
     "md5": "^2.3.0",
     "mime-types": "2.1.35",
-    "nanoid": "^4.0.2",
+    "nanoid": "^6.0.1",
     "parse-multipart": "^1.0.4",
     "re-resizable": "~6.9.11",
     "react-beautiful-dnd": "13.1.1",
