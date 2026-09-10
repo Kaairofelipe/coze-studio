@@ -44,7 +44,7 @@
     "@coze-data/feature-register": "workspace:*",
     "@coze-data/knowledge-stores": "workspace:*",
     "@coze-data/reporter": "workspace:*",
-    "@tiptap/core": "^2.12.0",
+    "@tiptap/core": "^3.31.3",
     "@tiptap/extension-hard-break": "^2.12.0",
     "@tiptap/extension-image": "^2.12.0",
     "@tiptap/extension-table": "^2.12.0",
@@ -59,7 +59,7 @@
     "dompurify": "3.0.8",
     "lodash-es": "^4.17.21",
     "mitt": "^3.0.1",
-    "nanoid": "^4.0.2",
+    "nanoid": "^6.0.1",
     "react-arborist": "^3.4.0",
     "react-pdf": "9.1.1",
     "use-resize-observer": "^9.1.0"
@@ -81,7 +81,7 @@
     "react-dom": "~18.2.0",
     "stylelint": "^15.11.0",
     "vite-plugin-svgr": "~3.3.0",
-    "vitest": "~3.0.5"
+    "vitest": "~5.0.0"
   },
   "peerDependencies": {
     "react": ">=18.2.0",

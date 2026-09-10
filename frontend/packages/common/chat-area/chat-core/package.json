@@ -50,7 +50,7 @@
     "eventsource-parser": "^1.0.0",
     "lodash-es": "^4.17.21",
     "md5": "^2.3.0",
-    "nanoid": "^4.0.2",
+    "nanoid": "^6.0.1",
     "web-streams-polyfill": "~3.3.2"
   },
   "devDependencies": {
@@ -67,7 +67,7 @@
     "debug": "^4.3.4",
     "mockjs": "~1.1.0",
     "sucrase": "^3.32.0",
-    "vitest": "~3.0.5"
+    "vitest": "~5.0.0"
   },
   "// deps": "debug@^4.3.4 为脚本自动补齐，请勿改动"
 }
